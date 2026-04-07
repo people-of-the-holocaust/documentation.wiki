@@ -13,6 +13,7 @@ Frontend shall...
 * Have a person page for each person that includes their name and any associated information 
 * Have a place page for each place that includes its name 
 * Communicate with database to get people and place data 
+* Have an interactive map where viewers can search through different locations from the ECG based on coordinates, and click on markers for more information. 
 
 Backend shall... 
 * Communicate with database via psycopg2 to input and organize people and place data 
